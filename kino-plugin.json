@@ -1,8 +1,8 @@
 {
   "id": "sololatino",
   "name": "SoloLatino",
-  "version": "0.3.13",
-  "apiVersion": 30,
+  "version": "0.3.14",
+  "apiVersion": 31,
   "entry": "plugin.js",
   "icon": "icon.png",
   "description": "Películas, series, anime y doramas en español latino de sololatino.net: sección propia, géneros, plataformas, búsqueda y varios servidores por título.",
@@ -180,6 +180,9 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "62cc31d3c1bc371a61dd8c0f7233bbcf60720bb51596163ef32ce29deef1c195b667cbe6c874352864d502b42297a43c7228a9d5ef1b38bda22e96a31a38720a"
-  }
+    "value": "189d1a99c1a595ef37be4ca728cdb966c66ca1bb7a606083f5da7e67d1a8d8dccdee6bcf91f623581e9a132eb628151bdd4a0177c222ce43a71385ecac251809"
+  },
+  "bundles": [
+    "xuper-plugin/kino-plugin-kino-resolver"
+  ]
 }
