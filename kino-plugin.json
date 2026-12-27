@@ -1,7 +1,7 @@
 {
   "id": "sololatino",
   "name": "SoloLatino",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "apiVersion": 31,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -180,7 +180,7 @@
   },
   "signature": {
     "authorKey": "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
-    "value": "aecf524bacfa20f007b7b564d5fdbc4a93178b6c3cd36a2bf2426de4e52c97a821610537af3b91727380a491557758ea4642085ba2b9cdd41a50aefa82005f01"
+    "value": "3d7ee99a8ce7b8eafb87358f756602a7d2310118afd5c6fb26a7c509e6d2ba69fd2436523a873672a6edfc1b567899c1c4c17010418304f916d1a1f4526fb10c"
   },
   "bundles": [
     "xuper-plugin/kino-plugin-kino-resolver"
